@@ -73,7 +73,7 @@ Recuerda que puedes hacer presentaciones previas para asegurarte de que el progr
 
 ## Repositorio
 
-[Enlace al Repositorio del Proyecto](https://github.com/AgustinBartoloni/Auto-S.A)
+[Enlace al Repositorio del Proyecto](https://github.com/gerbaudo19/Auto-S.A-main)
 
 ## Requisitos del Sistema
 
