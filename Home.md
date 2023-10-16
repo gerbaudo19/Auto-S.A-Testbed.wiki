@@ -99,6 +99,7 @@ Recuerda que puedes hacer presentaciones previas para asegurarte de que el progr
 ### Estructura del Proyecto
 
 El proyecto sigue una estructura de paquetes y módulos estándar de Spring Boot. Aquí está la estructura principal del proyecto:
+
 ![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/f7251c56-7637-4826-a7fd-7cb1f87ff545)
 
 
@@ -124,6 +125,7 @@ Para desplegar la aplicación en un entorno de producción, sigue las prácticas
 Esta documentación proporciona una visión general del proyecto Spring Boot y su configuración básica. Asegúrate de mantenerla actualizada a medida que el proyecto evoluciona y cambia.
 
 ## Dependencias de Maven
+
 ![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/37246255-5247-4091-9a23-b0710813447b)
 
 
