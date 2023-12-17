@@ -7,6 +7,7 @@
 - **Servidor MySQL:** Instalado y configurado para la persistencia de datos en el BackEnd.
 - **Hibernate, JPA:** Tecnologías utilizadas para la capa de persistencia en el BackEnd.
 - **XAMPP:** Se recomienda instalar XAMPP para crear un entorno de desarrollo local completo que incluye Apache (para el servidor web), MySQL (para la base de datos) y facilita la configuración del entorno.
+</details>
 
 <details>
 <summary>**Pruebas del BackEnd**</summary>
