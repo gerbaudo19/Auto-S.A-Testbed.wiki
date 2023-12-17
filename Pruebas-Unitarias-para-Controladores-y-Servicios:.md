@@ -1,5 +1,5 @@
 <details>
-<summary>**ClienteControllerTest**</summary>
+<summary>ClienteControllerTest</summary>
 
 - **createCliente**
   - **Descripción:** Prueba la creación de un nuevo cliente.
@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>**MarcaControllerTest**</summary>
+<summary>MarcaControllerTest</summary>
 
 - **findAll**
   - **Descripción:** Verifica la recuperación de la lista de marcas.
@@ -42,7 +42,7 @@
 </details>
 
 <details>
-<summary>**ModeloControllerTest**</summary>
+<summary>ModeloControllerTest</summary>
 
 - **findAll**
   - **Descripción:** Verifica la recuperación de la lista de modelos.
@@ -63,7 +63,7 @@
 </details>
 
 <details>
-<summary>**ServicioControllerTest**</summary>
+<summary>ServicioControllerTest</summary>
 
 - **findAll**
   - **Descripción:** Verifica la recuperación de la lista de servicios.
@@ -81,7 +81,7 @@
 </details>
 
 <details>
-<summary>**TecnicoControllerTest**</summary>
+<summary>TecnicoControllerTest</summary>
 
 - **createTecnico**
   - **Descripción:** Prueba la creación de un nuevo técnico.
