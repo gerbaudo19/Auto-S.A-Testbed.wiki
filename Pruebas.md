@@ -1,0 +1,1 @@
+Para ejecutar las pruebas de integración que involucran la base de datos MySQL, asegúrate de tener una base de datos de prueba configurada correctamente y modifica la configuración de prueba en “application.properties”.
