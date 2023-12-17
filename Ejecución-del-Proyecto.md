@@ -1,4 +1,4 @@
-<summary>Para compilar y ejecutar el proyecto localmente, sigue estos pasos:</summary>
+Para compilar y ejecutar el proyecto localmente, sigue estos pasos:
 
 ```bash
 # Clonar el repositorio del proyecto.
