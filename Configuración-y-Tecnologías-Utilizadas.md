@@ -8,12 +8,15 @@
 - **Hibernate, JPA:** Tecnologías utilizadas para la capa de persistencia en el BackEnd.
 - **XAMPP:** Se recomienda instalar XAMPP para crear un entorno de desarrollo local completo que incluye Apache (para el servidor web), MySQL (para la base de datos) y facilita la configuración del entorno.
 
-### Pruebas del BackEnd:
+<details>
+<summary>**Pruebas del BackEnd**</summary>
 
 - **JUnit 5:** Marco de pruebas unitarias utilizado para asegurar la corrección de las unidades individuales del código del BackEnd.
 - **Mockito:** Utilizado para crear objetos simulados (mocks) y realizar pruebas de comportamiento en entornos controlados.
+</details>
 
-### Herramientas de Testing del BackEnd:
+<details>
+<summary>**Herramientas de Testing del BackEnd**</summary>
 
 - **Postman:** Herramienta utilizada para la prueba de las funcionalidades del BackEnd. Permite realizar pruebas de integración y verificar el correcto funcionamiento de las API.
 </details>
