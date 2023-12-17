@@ -1,0 +1,1 @@
+Para la gestión de la base de datos en este proyecto, se utiliza Hibernate en conjunto con JPA (Java Persistence API). Esto permite que las tablas de la base de datos se generan automáticamente en función de las clases de entidad de Java que hemos definido en el código. Solo se realiza la creación de la base de datos con el Gestor de base de datos MySQL para su conexión.
