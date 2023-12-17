@@ -1,5 +1,5 @@
 <details>
-<summary>1. Gestión de Clientes:</summary>
+<summary>1. Gestión de Clientes</summary>
 
 - **Listar Clientes:** El sistema permitirá obtener la lista de todos los clientes registrados.
 - **Crear Cliente:** Se podrá agregar un nuevo cliente al sistema con información como nombre, apellido, DNI, teléfono, email, domicilio y fecha de registro.
@@ -9,7 +9,7 @@
 </details>
 
 <details>
-<summary>2. Gestión de Vehículos:</summary>
+<summary>2. Gestión de Vehículos</summary>
 
 - **Listar Vehículos:** Se permitirá obtener la lista de todos los vehículos registrados.
 - **Crear Vehículo:** El sistema permitirá agregar un nuevo vehículo asociado a un cliente, proporcionando información como modelo, año, kilometraje y patente.
@@ -20,7 +20,7 @@
 </details>
 
 <details>
-<summary>3. Gestión de Marcas y Modelos:</summary>
+<summary>3. Gestión de Marcas y Modelos</summary>
 
 - **Listar Marcas y Modelos:** Se permitirá obtener la lista de todas las marcas y modelos registrados.
 - **Crear Marca:** El sistema permitirá agregar una nueva marca.
@@ -34,7 +34,7 @@
 </details>
 
 <details>
-<summary>4. Gestión de Servicios:</summary>
+<summary>4. Gestión de Servicios</summary>
 
 - **Listar Servicios:** Se permitirá obtener la lista de todos los servicios registrados.
 - **Crear Servicio:** El sistema permitirá agregar un nuevo servicio, proporcionando información como nombre y descripción.
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary>5. Gestión de Órdenes de Trabajo:</summary>
+<summary>5. Gestión de Órdenes de Trabajo</summary>
 
 - **Listar Órdenes de Trabajo:** El sistema permitirá obtener la lista de todas las órdenes de trabajo registradas.
 - **Crear Orden de Trabajo:** Se podrá agregar una nueva orden de trabajo asociada a un vehículo, proporcionando información como observaciones, fecha de creación, hora de creación y estado.
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary>6. Gestión de Detalles de Órdenes de Trabajo:</summary>
+<summary>6. Gestión de Detalles de Órdenes de Trabajo</summary>
 
 - **Listar Detalles de Órdenes de Trabajo:** El sistema permitirá obtener la lista de todos los detalles de órdenes de trabajo registrados.
 - **Crear Detalle de Orden de Trabajo:** Se podrá agregar un nuevo detalle de orden de trabajo asociado a una orden de trabajo y un servicio específicos.
@@ -63,7 +63,7 @@
 </details>
 
 <details>
-<summary>7. Gestión de Personal de Trabajo:</summary>
+<summary>7. Gestión de Personal de Trabajo</summary>
 
 - **Listar Personal de Trabajo:** El sistema permitirá obtener la lista de todo el personal de trabajo registrado.
 - **Crear Personal de Trabajo:** Se podrá agregar un nuevo registro de personal de trabajo asociado a un técnico y una orden de trabajo específicos.
@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary>8. Gestión de Técnicos:</summary>
+<summary>8. Gestión de Técnicos</summary>
 
 - **Listar Técnicos:** El sistema permitirá obtener la lista de todos los técnicos registrados.
 - **Crear Técnico:** Se podrá agregar un nuevo técnico al sistema con información como nombre, apellido, DNI, teléfono, email y domicilio.
@@ -84,7 +84,7 @@
 </details>
 
 <details>
-<summary>9. Generación de Facturas:</summary>
+<summary>9. Generación de Facturas</summary>
 
 - **Crear Factura:** El sistema permitirá la creación de una factura asociada a una orden de trabajo específica.
 - **Asociar Servicios a Factura:** Se podrán asociar servicios realizados en una orden de trabajo a la factura correspondiente, especificando el precio de cada servicio.
