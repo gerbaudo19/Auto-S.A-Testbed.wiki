@@ -1,70 +1,108 @@
-
 <details>
-<summary>ClienteControllerTest:</summary>
+<summary>**ClienteControllerTest**</summary>
 
-1. createCliente: Prueba la creación de un nuevo cliente. Verifica respuesta exitosa y llamada única al método save del servicio.
+- **createCliente**
+  - **Descripción:** Prueba la creación de un nuevo cliente.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-2. findAll: Verifica que el controlador recupere la lista de clientes correctamente.
+- **findAll**
+  - **Descripción:** Verifica que el controlador recupere la lista de clientes correctamente.
 
-3. updateCliente: Prueba la actualización de información de un cliente existente. Verifica respuesta exitosa y llamada única al método save del servicio.
+- **updateCliente**
+  - **Descripción:** Prueba la actualización de información de un cliente existente.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-4. deleteCliente: Verifica que el controlador elimine un cliente correctamente.
+- **deleteCliente**
+  - **Descripción:** Verifica que el controlador elimine un cliente correctamente.
 
-5. findById: Prueba la búsqueda de un cliente por ID. Verifica respuesta exitosa.
-
-6. findByDni: Verifica la búsqueda de un cliente por DNI.
-
-7. findByNombre: Prueba la búsqueda de clientes por nombre.
+- **findById**
+  - **Descripción:** Prueba la búsqueda de un cliente por ID.
+  - **Verificación:** Respuesta exitosa.
 </details>
+
 <details>
-<summary>MarcaControllerTest:</summary>
+<summary>**MarcaControllerTest**</summary>
 
-1. findAll: Verifica la recuperación de la lista.
+- **findAll**
+  - **Descripción:** Verifica la recuperación de la lista de marcas.
 
-2. create: Prueba la creación de un nuevo elemento.
+- **create**
+  - **Descripción:** Prueba la creación de una nueva marca.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-3. update: Verifica la actualización de información existente.
+- **update**
+  - **Descripción:** Verifica la actualización de información de una marca existente.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-4. delete: Prueba la eliminación de un elemento.
+- **delete**
+  - **Descripción:** Prueba la eliminación de una marca.
 
-5. findByNombre (si aplica): Verifica la búsqueda por nombre.
+- **findByNombre**
+  - **Descripción:** Verifica la búsqueda de una marca por nombre.
 </details>
+
 <details>
-<summary>ModeloControllerTest:</summary>
+<summary>**ModeloControllerTest**</summary>
 
-1. findAll: Verifica la recuperación de la lista.
+- **findAll**
+  - **Descripción:** Verifica la recuperación de la lista de modelos.
 
-2. create: Prueba la creación de un nuevo elemento.
+- **create**
+  - **Descripción:** Prueba la creación de un nuevo modelo.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-3. update: Verifica la actualización de información existente.
+- **update**
+  - **Descripción:** Verifica la actualización de información de un modelo existente.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-4. delete: Prueba la eliminación de un elemento.
+- **delete**
+  - **Descripción:** Prueba la eliminación de un modelo.
 
-5. findByNombre (si aplica): Verifica la búsqueda por nombre.
+- **findByMarcaId**
+  - **Descripción:** Verifica la búsqueda de modelos por ID de marca.
 </details>
+
 <details>
-<summary>ServicioControllerTest:</summary>
+<summary>**ServicioControllerTest**</summary>
 
-1. findAll: Verifica la recuperación de la lista.
+- **findAll**
+  - **Descripción:** Verifica la recuperación de la lista de servicios.
 
-2. create: Prueba la creación de un nuevo elemento.
+- **create**
+  - **Descripción:** Prueba la creación de un nuevo servicio.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-3. update: Verifica la actualización de información existente.
+- **update**
+  - **Descripción:** Verifica la actualización de información de un servicio existente.
+  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
 
-4. delete: Prueba la eliminación de un elemento.
-
-5. findByNombre (si aplica): Verifica la búsqueda por nombre.
+- **delete**
+  - **Descripción:** Prueba la eliminación de un servicio.
 </details>
+
 <details>
-<summary>TecnicoControllerTest:</summary>
+<summary>**TecnicoControllerTest**</summary>
 
-1. findAll: Verifica la recuperación de la lista.
+- **createTecnico**
+  - **Descripción:** Prueba la creación de un nuevo técnico.
+  - **Verificación:** Respuesta exitosa.
 
-2. create: Prueba la creación de un nuevo elemento.
+- **findAll**
+  - **Descripción:** Verifica la recuperación de la lista de técnicos.
 
-3. update: Verifica la actualización de información existente.
+- **updateTecnico**
+  - **Descripción:** Verifica la actualización de información de un técnico existente.
+  - **Verificación:** Respuesta exitosa.
 
-4. delete: Prueba la eliminación de un elemento.
+- **deleteTecnico**
+  - **Descripción:** Prueba la eliminación de un técnico.
 
-5. findByNombre (si aplica): Verifica la búsqueda por nombre.
+- **findById**
+  - **Descripción:** Verifica la búsqueda de un técnico por ID.
+
+- **findByDni**
+  - **Descripción:** Verifica la búsqueda de un técnico por DNI.
+
+- **findByNombre**
+  - **Descripción:** Verifica la búsqueda de técnicos por nombre.
 </details>
