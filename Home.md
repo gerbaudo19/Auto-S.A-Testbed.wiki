@@ -1,1 +1,1 @@
-Welcome to the Auto-S.A-Testbed wiki!
+Esta wiki proporciona información crucial sobre el proyecto Spring Boot desarrollado para AutoSA por un equipo de profesionales en el marco del grupo 13 de la cátedra de Programación Avanzada en la Facultad Regional de Villa María.
