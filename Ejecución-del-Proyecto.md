@@ -1,5 +1,4 @@
-<details>
-<summary>**Para compilar y ejecutar el proyecto localmente, sigue estos pasos:**</summary>
+<summary>Para compilar y ejecutar el proyecto localmente, sigue estos pasos:</summary>
 
 ```bash
 # Clonar el repositorio del proyecto.
@@ -11,5 +10,3 @@ cd Auto-S.A
 # Ejecutar el siguiente comando Maven para compilar y ejecutar la aplicación:
 mvn spring-boot:run
 ```
-
-</details>
