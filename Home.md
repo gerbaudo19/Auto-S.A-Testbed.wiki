@@ -1,131 +1,176 @@
-# Documentación del Proyecto
+### <details><summary>Introducción</summary>
 
-## Introducción
+Este documento proporciona información esencial sobre el proyecto Spring Boot desarrollado para AutoSA por el equipo del grupo 13 de la cátedra de Programación Avanzada en la Facultad Regional de Villa María.
+</details>
 
-Este documento proporciona información esencial sobre el proyecto Spring Boot desarrollado por el equipo del proyecto [Nombre del Proyecto]. Este proyecto utiliza Java como lenguaje de programación principal, junto con el framework de persistencia Hibernate, una base de datos MySQL para almacenar datos y Maven para la gestión de dependencias. 
+### <details><summary>Requisitos Funcionales del Sistema</summary>
 
-Desarrollado por los integrantes del grupo 13 de la cátedra Programación Avanzada en la Facultad Regional de Villa María.
+1. **Gestión de Clientes:**
+   - Listar Clientes
+   - Crear Cliente
+   - Actualizar Cliente
+   - Eliminar Cliente
+   - Buscar Cliente por DNI
 
-## Entrega 1: Producto Mínimo Viable (PMV)
+2. **Gestión de Vehículos:**
+   - Listar Vehículos
+   - Crear Vehículo
+   - Actualizar Vehículo
+   - Eliminar Vehículo
+   - Buscar Vehículo por Patente
+   - Listar Vehículos por Cliente
 
-La primera entrega está programada para el 11 de septiembre y debe incluir las siguientes funcionalidades como parte del Producto Mínimo Viable (PMV):
+3. **Gestión de Marcas y Modelos:**
+   - Listar Marcas y Modelos
+   - Crear Marca
+   - Actualizar Marca
+   - Eliminar Marca
+   - Buscar Marca por Nombre
+   - Crear Modelo
+   - Actualizar Modelo
+   - Eliminar Modelo
+   - Listar Modelos por Marca
 
-1. **Alta, Baja y Modificación (ABM) de Marca**
-   - **Descripción:** Permite gestionar marcas de vehículos, incluyendo la creación, eliminación y actualización de registros.
+4. **Gestión de Servicios:**
+   - Listar Servicios
+   - Crear Servicio
+   - Actualizar Servicio
+   - Eliminar Servicio
 
-2. **Alta, Baja y Modificación (ABM) de Modelo**
-   - **Descripción:** Permite gestionar modelos de vehículos, incluyendo la creación, eliminación y actualización de registros.
+5. **Gestión de Órdenes de Trabajo:**
+   - Listar Órdenes de Trabajo
+   - Crear Orden de Trabajo
+   - Actualizar Orden de Trabajo
+   - Eliminar Orden de Trabajo
+   - Buscar Orden de Trabajo por ID
+   - Obtener Última Orden de Trabajo
 
-3. **Alta, Baja y Modificación (ABM) de Vehículo**
-   - **Descripción:** Permite gestionar vehículos con datos mínimos, incluyendo patente, marca y modelo. Incluye la creación, eliminación y actualización de registros.
+6. **Gestión de Detalles de Órdenes de Trabajo:**
+   - Listar Detalles de Órdenes de Trabajo
+   - Crear Detalle de Orden de Trabajo
+   - Actualizar Detalle de Orden de Trabajo
+   - Eliminar Detalle de Orden de Trabajo
 
-4. **Alta, Baja y Modificación (ABM) de Cliente**
-   - **Descripción:** Permite gestionar clientes, incluyendo la creación, eliminación y actualización de registros.
+7. **Gestión de Personal de Trabajo:**
+   - Listar Personal de Trabajo
+   - Crear Personal de Trabajo
+   - Actualizar Personal de Trabajo
+   - Eliminar Personal de Trabajo
 
-5. **Alta, Baja y Modificación (ABM) de Técnico**
-   - **Descripción:** Permite gestionar técnicos, incluyendo la creación, eliminación y actualización de registros.
+8. **Gestión de Técnicos:**
+   - Listar Técnicos
+   - Crear Técnico
+   - Actualizar Técnico
+   - Eliminar Técnico
+   - Buscar Técnico por DNI
+   - Buscar Técnico por ID
+   - Buscar Técnicos por Nombre
 
-## Entrega 2
+9. **Generación de Facturas:**
+   - Crear Factura
+   - Asociar Servicios a Factura
+   - Calcular Total de Factura
+   - Aplicar Alícuota de Marca a la Factura
+   - Visualizar Detalles de Factura
+   - Descargar Factura
+</details>
 
-**Requisitos Fundamentales:**
+### <details><summary>Repositorio</summary>
 
-1. **Validaciones Necesarias:** El sistema debe contar con las validaciones necesarias para su correcto funcionamiento.
-2. **Repositorio:** La entrega debe estar alojada en un repositorio para facilitar el acceso y la colaboración.
-3. **Documentación Asociada:** Asegúrate de que la entrega incluya documentación asociada que describa la funcionalidad y cómo utilizar el sistema.
+[Enlace al Repositorio en GitHub](https://github.com/AgustinBartoloni/Auto-S.A)
+</details>
 
-**Presentaciones Previas:**
+### <details><summary>Configuración y Tecnologías Utilizadas</summary>
 
-Recuerda que puedes hacer presentaciones previas para asegurarte de que el progreso se ajusta a las expectativas.
-
-## Anexo: Funcionalidades Requeridas
-
-### Gestión de Clientes
-
-**Historia de Usuario 1: Registro de Datos de Cliente**
-
-- **Descripción:** Como usuario, quiero poder registrar los datos de un nuevo cliente en el sistema, incluyendo nombre, dirección, información de contacto y registros de servicios anteriores, para mantener un historial completo.
-
-**Criterios de Aceptación:**
-
-- El sistema debe permitir el registro de nuevos clientes, solicitando información como nombre, dirección, número de teléfono y dirección de correo electrónico.
-- Debe ser posible acceder y modificar la información del cliente en cualquier momento.
-- Los datos del cliente deben estar almacenados de manera segura y protegidos contra accesos no autorizados.
-
-**Historia de Usuario 2: Información Adicional del Cliente**
-
-- **Descripción:** Como usuario, quiero tener la capacidad de agregar información adicional del cliente, como su licencia de conducir o el modelo de su automóvil, para tener detalles relevantes a mano.
-
-**Historia de Usuario 3: Búsqueda y Filtrado de Clientes**
-
-- **Descripción:** Como usuario, quiero poder buscar y filtrar la lista de clientes según criterios como nombre o fecha de última visita, para acceder rápidamente a la información necesaria.
-
-### Gestión de Registros de Vehículos
-
-**Historia de Usuario 4: Creación de Órdenes de Trabajo**
-
-- **Descripción:** Como usuario, quiero poder crear una orden de trabajo para cada vehículo que ingresa al taller, registrando los datos del cliente, los servicios solicitados y cualquier otra información relevante.
-
-**Criterios de Aceptación:**
-
-- El sistema debe permitir la creación de órdenes de trabajo, solicitando la información del vehículo, como la marca, modelo, año y patente.
-- Debe ser posible registrar los servicios solicitados por el cliente, así como cualquier información adicional relevante, como problemas específicos o instrucciones especiales.
-- El sistema debe generar automáticamente un número de orden de trabajo único para cada registro.
-
-## Repositorio
-
-[Enlace al Repositorio del Proyecto](https://github.com/gerbaudo19/Auto-S.A-main)
-
-## Requisitos del Sistema
-
-**BackEnd**
-
-- Java JDK 17.0.8
+**BackEnd:**
+- Java JDK 17
 - Maven 3.1.3
-- Sistema Operativo: Windows, macOS o Linux.
-- Servidor MySQL instalado y configurado.
+- Sistema Operativo: Windows, macOS o Linux
+- Servidor MySQL
 - Hibernate, JPA
-- XAMPP: Se recomienda instalar XAMPP para crear un entorno de desarrollo local completo que incluye Apache (para el servidor web), MySQL (para la base de datos).
-- Postman (Para la prueba de las funcionalidades del backend).
+- XAMPP
 
-**FrontEnd**
+**Pruebas del BackEnd:**
+- JUnit 5
+- Mockito
 
-- HTML5
-- CSS
-- Bootstrap 5
-- JavaScript
+**Herramientas de Testing del BackEnd:**
+- Postman
 
-## Configuración de la Base de Datos
+**FrontEnd:**
+- HTML5, CSS, Bootstrap 5, JavaScript
+</details>
 
-### Estructura del Proyecto
+### <details><summary>Configuración de la base de datos</summary>
 
-El proyecto sigue una estructura de paquetes y módulos estándar de Spring Boot. Aquí está la estructura principal del proyecto:
+*La configuración de la base de datos se realiza utilizando Hibernate en conjunto con JPA, generando automáticamente las tablas a partir de las clases de entidad de Java.*
+</details>
 
-![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/f7251c56-7637-4826-a7fd-7cb1f87ff545)
+### <details><summary>Estructura del Proyecto</summary>
 
+El proyecto sigue una estructura estándar de paquetes y módulos de Spring Boot.
+</details>
 
-### Configuración de la Base de Datos y Creación Automática de Tablas
+### <details><summary>Configuración de la Base de Datos y Creación Automática de Tablas</summary>
 
-Para la gestión de la base de datos en este proyecto, se utiliza Hibernate en conjunto con JPA (Java Persistence API). Esto permite que las tablas de la base de datos se generen automáticamente en función de las clases de entidad de Java que hemos definido en el código. Solo se realiza la creación de la base de datos con el Gestor de base de datos MySQL para su conexión.
+La gestión de la base de datos se realiza con Hibernate y JPA. Las tablas se generan automáticamente a partir de las clases de entidad de Java. La creación se efectúa utilizando el Gestor de base de datos MySQL.
+</details>
 
-![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/eaaa4369-f0ea-4e24-afbb-3b2b1b3cedb9)
+### <details><summary>Diagrama de Entidad-Relación (DER)</summary>
 
+[Insertar Diagrama de Entidad-Relación aquí]
+</details>
 
-### Diagrama de Entidad-Relación (DER)
+### <details><summary>Pruebas</summary>
 
-![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/e7ce9e65-b76e-4685-b7f0-efba4d7cce38)
+Para ejecutar pruebas de integración con la base de datos MySQL, asegúrate de configurar una base de datos de prueba y ajustar la configuración en "application.properties".
+</details>
 
-### Pruebas
+### <details><summary>Despliegue</summary>
 
-Para ejecutar las pruebas de integración que involucran la base de datos MySQL, asegúrate de tener una base de datos de prueba configurada correctamente y modifica la configuración de prueba en `application.properties`.
+Para el despliegue en entorno de producción, sigue las prácticas recomendadas de empaquetado y despliegue de Spring Boot. Configura la base de datos de producción según las necesidades específicas.
+</details>
 
-### Despliegue
+### <details><summary>Dependencias de Maven</summary>
 
-Para desplegar la aplicación en un entorno de producción, sigue las prácticas recomendadas de empaquetado y despliegue de Spring Boot. Asegúrate de configurar la base de datos de producción según las necesidades específicas.
+Asegúrate de que las dependencias en el archivo `pom.xml` estén correctamente configuradas y actualizadas.
+</details>
 
-Esta documentación proporciona una visión general del proyecto Spring Boot y su configuración básica. Asegúrate de mantenerla actualizada a medida que el proyecto evoluciona y cambia.
+### <details><summary>Pruebas Unitarias para Controladores y Servicios</summary>
 
-## Dependencias de Maven
+**ClienteControllerTest:**
+1. createCliente
+2. findAll
+3. updateCliente
+4. deleteCliente
+5. findById
+6. findByDni
+7. findByNombre
 
-![image](https://github.com/gerbaudo19/Auto-S.A-main/assets/67245961/37246255-5247-4091-9a23-b0710813447b)
+**MarcaControllerTest, ModeloControllerTest, ServicioControllerTest, TecnicoControllerTest:**
+1. findAll
+2. create
+3. update
+4. delete
+5. findByNombre (si aplica)
+</details>
+
+### <details><summary>Ejecución del Proyecto</summary>
+
+1. Clonar el repositorio del proyecto:
+   ```
+   git clone https://github.com/AgustinBartoloni/Auto-S.A.git
+   ```
+
+2. Navegar al directorio raíz del proyecto:
+   ```
+   cd Auto-S.A
+   ```
+
+3. Ejecutar el siguiente comando Maven para compilar y ejecutar la aplicación:
+   ```
+   mvn spring-boot:run
+   ```
+</details>
 
 
