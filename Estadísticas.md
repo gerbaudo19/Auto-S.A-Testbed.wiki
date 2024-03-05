@@ -12,6 +12,12 @@
   <p><strong>Definición de Estadística:</strong> Clasificación de técnicos según el número total de servicios completados en un periodo de tiempo.</p>
 
   <p><strong>Explicación:</strong> Proporciona una visión rápida del rendimiento relativo entre técnicos, sin detallar demasiado, facilitando la identificación de áreas de mejora. Esta estadística puede utilizarse para reconocer a los técnicos más productivos, así como para identificar a aquellos que podrían necesitar capacitación adicional o apoyo.</p>
+
+![image](https://github.com/gerbaudo19/Auto-S.A-Testbed/assets/67245961/33cbb24a-8c4d-4a59-93bb-4a7e4a0102ce)
+
+![image](https://github.com/gerbaudo19/Auto-S.A-Testbed/assets/67245961/e359a1a9-9fd2-44a1-829d-671183bd1748)
+
+
 </details>
 
 <details>
