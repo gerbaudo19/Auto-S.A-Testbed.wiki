@@ -1,108 +1,41 @@
-<details>
-<summary>ClienteControllerTest</summary>
+# Pruebas Unitarias
 
-- **createCliente**
-  - **Descripción:** Prueba la creación de un nuevo cliente.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
+Las pruebas unitarias son una parte fundamental del desarrollo de software en nuestro proyecto. Permiten verificar el correcto funcionamiento de unidades individuales de código, como métodos y funciones, de manera aislada y repetible. Aquí se describen las prácticas y convenciones que seguimos al escribir y ejecutar pruebas unitarias en nuestro proyecto.
 
-- **findAll**
-  - **Descripción:** Verifica que el controlador recupere la lista de clientes correctamente.
+## Herramientas Utilizadas
 
-- **updateCliente**
-  - **Descripción:** Prueba la actualización de información de un cliente existente.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
+En nuestro proyecto, utilizamos las siguientes herramientas para escribir y ejecutar pruebas unitarias:
 
-- **deleteCliente**
-  - **Descripción:** Verifica que el controlador elimine un cliente correctamente.
+- **JUnit**: Framework de pruebas unitarias para Java.
+- **Mockito**: Biblioteca de Mockito para crear y verificar comportamientos de objetos simulados (mocks) en las pruebas.
+- **Spring Boot Test**: Integración de Spring Boot con pruebas unitarias y de integración.
+- **Maven**: Herramienta de gestión de proyectos para construir y administrar dependencias, incluidas las bibliotecas de pruebas.
 
-- **findById**
-  - **Descripción:** Prueba la búsqueda de un cliente por ID.
-  - **Verificación:** Respuesta exitosa.
-</details>
+## Convenciones de Nomenclatura
 
-<details>
-<summary>MarcaControllerTest</summary>
+Seguimos las siguientes convenciones de nomenclatura al escribir pruebas unitarias:
 
-- **findAll**
-  - **Descripción:** Verifica la recuperación de la lista de marcas.
+- Los nombres de las clases de prueba deben tener el mismo nombre que la clase que están probando, seguido de "Test". Por ejemplo, `MiClaseTest`.
+- Los métodos de prueba deben comenzar con el prefijo "test" seguido de una descripción del comportamiento que están probando.
 
-- **create**
-  - **Descripción:** Prueba la creación de una nueva marca.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
+## Ejemplo de Prueba Unitaria
 
-- **update**
-  - **Descripción:** Verifica la actualización de información de una marca existente.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
+```java
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
-- **delete**
-  - **Descripción:** Prueba la eliminación de una marca.
+public class MiClaseTest {
 
-- **findByNombre**
-  - **Descripción:** Verifica la búsqueda de una marca por nombre.
-</details>
+    @Test
+    public void testSuma() {
+        // Arrange
+        MiClase miClase = new MiClase();
 
-<details>
-<summary>ModeloControllerTest</summary>
+        // Act
+        int resultado = miClase.suma(2, 3);
 
-- **findAll**
-  - **Descripción:** Verifica la recuperación de la lista de modelos.
+        // Assert
+        assertEquals(5, resultado);
+    }
+}
 
-- **create**
-  - **Descripción:** Prueba la creación de un nuevo modelo.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
-
-- **update**
-  - **Descripción:** Verifica la actualización de información de un modelo existente.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
-
-- **delete**
-  - **Descripción:** Prueba la eliminación de un modelo.
-
-- **findByMarcaId**
-  - **Descripción:** Verifica la búsqueda de modelos por ID de marca.
-</details>
-
-<details>
-<summary>ServicioControllerTest</summary>
-
-- **findAll**
-  - **Descripción:** Verifica la recuperación de la lista de servicios.
-
-- **create**
-  - **Descripción:** Prueba la creación de un nuevo servicio.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
-
-- **update**
-  - **Descripción:** Verifica la actualización de información de un servicio existente.
-  - **Verificación:** Respuesta exitosa y llamada única al método save del servicio.
-
-- **delete**
-  - **Descripción:** Prueba la eliminación de un servicio.
-</details>
-
-<details>
-<summary>TecnicoControllerTest</summary>
-
-- **createTecnico**
-  - **Descripción:** Prueba la creación de un nuevo técnico.
-  - **Verificación:** Respuesta exitosa.
-
-- **findAll**
-  - **Descripción:** Verifica la recuperación de la lista de técnicos.
-
-- **updateTecnico**
-  - **Descripción:** Verifica la actualización de información de un técnico existente.
-  - **Verificación:** Respuesta exitosa.
-
-- **deleteTecnico**
-  - **Descripción:** Prueba la eliminación de un técnico.
-
-- **findById**
-  - **Descripción:** Verifica la búsqueda de un técnico por ID.
-
-- **findByDni**
-  - **Descripción:** Verifica la búsqueda de un técnico por DNI.
-
-- **findByNombre**
-  - **Descripción:** Verifica la búsqueda de técnicos por nombre.
-</details>
