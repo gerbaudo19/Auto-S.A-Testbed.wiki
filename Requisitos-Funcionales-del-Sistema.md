@@ -103,7 +103,6 @@
 - **Calcular Total de Factura:** El sistema calculará automáticamente el total de la factura sumando los precios de los servicios asociados.
 - **Aplicar Alícuota de Marca a la Factura:** 
 
-
 ![image](https://github.com/gerbaudo19/Auto-S.A-Testbed/assets/67245961/12d148db-39b0-4b36-b4a8-5e0db446c6b4)
 
 </details>
